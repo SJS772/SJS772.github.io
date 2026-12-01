@@ -3,136 +3,394 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的个人主页</title>
+    <title>史佳硕 - 个人作业主页</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: "Microsoft YaHei", sans-serif;
+            font-family: "Microsoft Yahei", sans-serif;
         }
         body {
-            background-color: #f4f7ff;
+            background-color: #f4f7fa;
             color: #333;
             line-height: 1.6;
         }
         header {
-            background: linear-gradient(135deg, #667eea, #764ba2);
+            background: #2c3e50;
             color: white;
+            padding: 40px 20px;
             text-align: center;
-            padding: 60px 20px;
-        }
-        .avatar {
-            width: 140px;
-            height: 140px;
-            border-radius: 50%;
-            border: 4px #fff solid;
-            object-fit: cover;
-            margin-bottom: 16px;
         }
         header h1 {
-            font-size: 32px;
+            font-size: 2.2rem;
             margin-bottom: 8px;
         }
         header p {
-            font-size: 18px;
-            opacity: 0.9;
+            opacity: 0.85;
+            font-size: 1rem;
         }
         .container {
-            max-width: 1000px;
-            margin: 40px auto;
+            max-width: 1100px;
+            margin: 30px auto;
             padding: 0 20px;
         }
         .card {
             background: #fff;
-            border-radius: 14px;
-            padding: 30px;
+            border-radius: 12px;
+            padding: 24px;
             margin-bottom: 24px;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
         }
         .card h2 {
-            color: #667eea;
+            color: #2c3e50;
             margin-bottom: 16px;
-            border-left: 4px solid #667eea;
+            border-left: 4px solid #3498db;
             padding-left: 12px;
         }
-        .skill-list {
+        .info-row {
             display: flex;
             flex-wrap: wrap;
+            gap: 12px 30px;
+            margin-bottom: 10px;
+        }
+        .info-item span:first-child {
+            font-weight: bold;
+            color: #555;
+        }
+        .form-wrap {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 12px;
+            margin-bottom: 16px;
         }
-        .skill-tag {
-            background: #e8edff;
-            color: #667eea;
-            padding: 6px 14px;
-            border-radius: 20px;
+        input, select, textarea, button {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
         }
-        .project-item {
-            padding: 16px;
-            border: 1px #eee solid;
-            border-radius: 10px;
-            margin-bottom:12px;
+        textarea {
+            grid-column: 1 / -1;
+            resize: vertical;
+            min-height: 90px;
         }
-        .project-item h3 {
-            margin-bottom:6px;
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+        button {
+            cursor: pointer;
+            border: none;
+            transition: 0.2s;
+        }
+        .btn-primary {
+            background-color: #3498db;
+            color: white;
+        }
+        .btn-success {
+            background-color: #27ae60;
+            color: white;
+        }
+        .btn-warning {
+            background-color: #f39c12;
+            color: white;
+        }
+        .btn-danger {
+            background-color: #e74c3c;
+            color: white;
+        }
+        button:hover {
+            opacity: 0.88;
+        }
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #eee;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f8f9fa;
+        }
+        .done {
+            background-color: #ecf9f0;
+        }
+        .operate-btn {
+            padding: 5px 8px;
+            font-size: 13px;
+            margin: 0 2px;
+        }
+        .preview-img {
+            max-width: 180px;
+            border-radius: 6px;
+            margin-top:6px;
         }
         footer {
             text-align: center;
-            padding:30px;
-            color:#777;
-        }
-        a {
-            color:#667eea;
-            text-decoration:none;
+            padding: 20px;
+            color: #777;
+            font-size: 14px;
         }
     </style>
 </head>
 <body>
     <header>
-        <img class="avatar" src="https://picsum.photos/id/1025/200/200" alt="头像">
-        <h1>史佳硕</h1>
-        <p>工程造价专业 | 大一学生</p>
+        <h1>史佳硕 | 个人作业主页</h1>
+        <p>工程造价专业 · 作业管理平台</p>
     </header>
     <div class="container">
+        <!-- 个人信息卡片 -->
         <div class="card">
-            <h2>👋 关于我</h2>
-            <p>
-                我是一名工程造价专业大一学生，正在学习BIM、造价相关基础知识，平时喜欢运动、听音乐，打好专业基础，慢慢积累工程相关知识，积极适应大学生活。
-            </p>
-        </div>
-
-        <div class="card">
-            <h2>🛠️ 正在学习</h2>
-            <div class="skill-list">
-                <span class="skill-tag">BIM基础</span>
-                <span class="skill-tag">工程识图</span>
-                <span class="skill-tag">CAD入门</span>
-                <span class="skill-tag">建筑基础</span>
-                <span class="skill-tag">Office</span>
+            <h2>个人信息</h2>
+            <div class="info-row">
+                <div class="info-item"><span>姓名：</span>史佳硕</div>
+                <div class="info-item"><span>专业：</span>工程造价</div>
+                <div class="info-item"><span>学历：</span>本科</div>
+            </div>
+            <div class="info-row">
+                <div class="info-item"><span>简介：</span>用于存放课程作业、接收老师发布的任务，记录作业进度。</div>
             </div>
         </div>
 
+        <!-- 作业管理卡片（简化快速提交） -->
         <div class="card">
-            <h2>📁 学习计划</h2>
-            <div class="project-item">
-                <h3>学好专业基础课</h3>
-                <p>掌握建筑识图、建筑构造等基础内容，为以后算量、计价打好底子。</p>
+            <h2>作业中心（快速提交）</h2>
+            <div class="form-wrap">
+                <input id="workTitle" placeholder="作业标题（必填）">
+                <input id="workTeacher" placeholder="授课老师">
+                <input id="workCourse" placeholder="课程名称">
+                <input id="workDeadline" type="date">
+                <select id="workStatus">
+                    <option value="未完成">未完成</option>
+                    <option value="已完成">已完成</option>
+                </select>
+                <input id="imgUrl" placeholder="图片链接（可选，图床链接）">
+                <textarea id="workContent" placeholder="作业内容、文字说明、附件链接等，任意形式都可以填写"></textarea>
             </div>
-            <div class="project-item">
-                <h3>软件入门练习</h3>
-                <p>慢慢熟悉CAD、BIM建模软件，跟着教程练习简单建模。</p>
+            <div class="btn-group">
+                <button class="btn-primary" onclick="addWork()">提交作业</button>
+                <button class="btn-warning" onclick="exportData()">导出备份</button>
+                <button class="btn-success" onclick="importData()">导入备份</button>
+                <input type="file" id="fileInput" accept=".json" style="display:none" onchange="readFile(event)">
             </div>
-        </div>
-
-        <div class="card">
-            <h2>📬 联系我</h2>
-            <p>邮箱：example@shturl.</p>
-            <p>微信：xxxxxx</p>
+            <div class="filter-bar">
+                <input id="search" placeholder="搜索标题/老师/课程" oninput="render()">
+                <select id="filterTeacher" onchange="render()">
+                    <option value="">全部老师</option>
+                </select>
+                <select id="filterStatus" onchange="render()">
+                    <option value="">全部状态</option>
+                    <option value="未完成">未完成</option>
+                    <option value="已完成">已完成</option>
+                </select>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>老师</th>
+                        <th>课程</th>
+                        <th>作业标题</th>
+                        <th>截止日期</th>
+                        <th>状态</th>
+                        <th>内容预览</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
         </div>
     </div>
-
     <footer>
-        <p>© 2026 史佳硕的个人主页</p>
+        © 史佳硕 作业主页
     </footer>
+
+    <script>
+        // ========== 密码设置，在这里可以自行修改密码 ==========
+        const SITE_PASSWORD = "sj2026";
+        let workList = JSON.parse(localStorage.getItem("workList")) || [];
+        let editIndex = -1;
+
+        // 密码校验函数
+        function checkPassword(){
+            const pwd = prompt("请输入操作密码：");
+            if(pwd === null) return false;
+            if(pwd !== SITE_PASSWORD){
+                alert("密码错误！");
+                return false;
+            }
+            return true;
+        }
+
+        function save() {
+            localStorage.setItem("workList", JSON.stringify(workList));
+        }
+
+        function addWork() {
+            // 新增作业前验证密码
+            if(!checkPassword()) return;
+
+            const title = document.getElementById("workTitle").value.trim();
+            const teacher = document.getElementById("workTeacher").value.trim();
+            const course = document.getElementById("workCourse").value.trim();
+            const deadline = document.getElementById("workDeadline").value;
+            const status = document.getElementById("workStatus").value;
+            const content = document.getElementById("workContent").value.trim();
+            const imgUrl = document.getElementById("imgUrl").value.trim();
+
+            if (!title) {
+                alert("作业标题不能为空！");
+                return;
+            }
+            const item = { title, teacher, course, deadline, status, content, imgUrl };
+            if (editIndex >= 0) {
+                workList[editIndex] = item;
+                editIndex = -1;
+            } else {
+                workList.push(item);
+            }
+            save();
+            clearInput();
+            render();
+            alert("提交成功！");
+        }
+
+        function clearInput() {
+            document.getElementById("workTitle").value = "";
+            document.getElementById("workTeacher").value = "";
+            document.getElementById("workCourse").value = "";
+            document.getElementById("workDeadline").value = "";
+            document.getElementById("workStatus").value = "未完成";
+            document.getElementById("workContent").value = "";
+            document.getElementById("imgUrl").value = "";
+        }
+
+        function render() {
+            const search = document.getElementById("search").value.toLowerCase();
+            const fTeacher = document.getElementById("filterTeacher").value;
+            const fStatus = document.getElementById("filterStatus").value;
+
+            let tempList = workList.filter(item => {
+                const txt = (item.teacher + item.course + item.title).toLowerCase();
+                const matchSearch = txt.includes(search);
+                const matchT = !fTeacher || item.teacher === fTeacher;
+                const matchS = !fStatus || item.status === fStatus;
+                return matchSearch && matchT && matchS;
+            })
+
+            const body = document.getElementById("tableBody");
+            body.innerHTML = "";
+            tempList.forEach((item, idx) => {
+                const tr = document.createElement("tr");
+                if (item.status === "已完成") tr.className = "done";
+
+                let previewHtml = "";
+                if(item.imgUrl){
+                    previewHtml += `<br><img class="preview-img" src="${item.imgUrl}" alt="作业图片">`
+                }
+                if(item.content){
+                    previewHtml = item.content.slice(0,40) + (item.content.length>40?"...":"") + previewHtml;
+                }
+
+                tr.innerHTML = `
+                    <td>${item.teacher || "-"}</td>
+                    <td>${item.course || "-"}</td>
+                    <td>${item.title}</td>
+                    <td>${item.deadline || "-"}</td>
+                    <td>${item.status}</td>
+                    <td style="max-width:240px;">${previewHtml || "无内容"}</td>
+                    <td>
+                        <button class="operate-btn btn-success" onclick="toggleStatus(${workList.indexOf(item)})">切换状态</button>
+                        <button class="operate-btn btn-warning" onclick="edit(${workList.indexOf(item)})">编辑</button>
+                        <button class="operate-btn btn-danger" onclick="del(${workList.indexOf(item)})">删除</button>
+                    </td>
+                `
+                body.appendChild(tr);
+            })
+
+            // 更新老师筛选下拉
+            const tSet = [...new Set(workList.map(x => x.teacher).filter(Boolean))];
+            const selT = document.getElementById("filterTeacher");
+            selT.innerHTML = `<option value="">全部老师</option>`;
+            tSet.forEach(t => selT.innerHTML += `<option value="${t}">${t}</option>`);
+        }
+
+        function toggleStatus(i) {
+            if(!checkPassword()) return;
+            workList[i].status = workList[i].status === "未完成" ? "已完成" : "未完成";
+            save();
+            render();
+        }
+
+        function edit(i) {
+            if(!checkPassword()) return;
+            editIndex = i;
+            const it = workList[i];
+            document.getElementById("workTitle").value = it.title;
+            document.getElementById("workTeacher").value = it.teacher;
+            document.getElementById("workCourse").value = it.course;
+            document.getElementById("workDeadline").value = it.deadline;
+            document.getElementById("workStatus").value = it.status;
+            document.getElementById("workContent").value = it.content;
+            document.getElementById("imgUrl").value = it.imgUrl;
+            window.scrollTo(0,0);
+        }
+
+        function del(i) {
+            if(!checkPassword()) return;
+            if(confirm("确定删除这条作业？")){
+                workList.splice(i,1);
+                save();
+                render();
+            }
+        }
+
+        function exportData() {
+            if(!checkPassword()) return;
+            const blob = new Blob([JSON.stringify(workList,null,2)], {type:"application/json"});
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "作业备份.json";
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+        function importData(){
+            if(!checkPassword()) return;
+            document.getElementById("fileInput").click();
+        }
+        function readFile(e){
+            const f = e.target.files[0];
+            if(!f) return;
+            const r = new FileReader();
+            r.onload = function(ev){
+                try{
+                    const arr = JSON.parse(ev.target.result);
+                    if(Array.isArray(arr)){
+                        workList = arr;
+                        save();
+                        render();
+                        alert("导入成功！");
+                    }
+                }catch(err){
+                    alert("文件格式错误");
+                }
+            }
+            r.readAsText(f);
+        }
+        render();
+    </script>
 </body>
 </html>
