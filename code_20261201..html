@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f4f7ff;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px #fff solid;
+            object-fit: cover;
+            margin-bottom: 16px;
+        }
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 30px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 16px;
+            border-left: 4px solid #667eea;
+            padding-left: 12px;
+        }
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .skill-tag {
+            background: #e8edff;
+            color: #667eea;
+            padding: 6px 14px;
+            border-radius: 20px;
+        }
+        .project-item {
+            padding: 16px;
+            border: 1px #eee solid;
+            border-radius: 10px;
+            margin-bottom:12px;
+        }
+        .project-item h3 {
+            margin-bottom:6px;
+        }
+        footer {
+            text-align: center;
+            padding:30px;
+            color:#777;
+        }
+        a {
+            color:#667eea;
+            text-decoration:none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img class="avatar" src="https://picsum.photos/id/1025/200/200" alt="头像">
+        <h1>史佳硕</h1>
+        <p>工程造价专业 | 大一学生</p>
+    </header>
+    <div class="container">
+        <div class="card">
+            <h2>👋 关于我</h2>
+            <p>
+                我是一名工程造价专业大一学生，正在学习BIM、造价相关基础知识，平时喜欢运动、听音乐，打好专业基础，慢慢积累工程相关知识，积极适应大学生活。
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🛠️ 正在学习</h2>
+            <div class="skill-list">
+                <span class="skill-tag">BIM基础</span>
+                <span class="skill-tag">工程识图</span>
+                <span class="skill-tag">CAD入门</span>
+                <span class="skill-tag">建筑基础</span>
+                <span class="skill-tag">Office</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📁 学习计划</h2>
+            <div class="project-item">
+                <h3>学好专业基础课</h3>
+                <p>掌握建筑识图、建筑构造等基础内容，为以后算量、计价打好底子。</p>
+            </div>
+            <div class="project-item">
+                <h3>软件入门练习</h3>
+                <p>慢慢熟悉CAD、BIM建模软件，跟着教程练习简单建模。</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📬 联系我</h2>
+            <p>邮箱：example@shturl.</p>
+            <p>微信：xxxxxx</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 史佳硕的个人主页</p>
+    </footer>
+</body>
+</html>
