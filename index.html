@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>史佳硕 - 个人作业主页</title>
+    <title>我的个人主页</title>
     <style>
         * {
             margin: 0;
@@ -14,66 +14,82 @@
         body {
             background-color: #f4f7fa;
             color: #333;
-            line-height: 1.6;
+            line-height: 1.7;
+            padding-bottom: 40px;
         }
-        header {
-            background: #2c3e50;
-            color: white;
-            padding: 40px 20px;
+        .banner {
+            background: linear-gradient(135deg, #5078f2, #805ad5);
+            color: #fff;
             text-align: center;
+            padding: 60px 20px;
         }
-        header h1 {
-            font-size: 2.2rem;
+        .banner h1 {
+            font-size: 3.2rem;
             margin-bottom: 8px;
         }
-        header p {
-            opacity: 0.85;
-            font-size: 1rem;
+        .banner p {
+            font-size: 1.2rem;
+            opacity: 0.9;
         }
         .container {
-            max-width: 1100px;
-            margin: 30px auto;
-            padding: 0 20px;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 24px 20px;
         }
         .card {
-            background: #fff;
-            border-radius: 12px;
-            padding: 24px;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 28px;
             margin-bottom: 24px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
         }
-        .card h2 {
-            color: #2c3e50;
+        .card-title {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            color: #5078f2;
             margin-bottom: 16px;
-            border-left: 4px solid #3498db;
-            padding-left: 12px;
+            gap: 8px;
         }
-        .info-row {
+        .tag-group {
             display: flex;
             flex-wrap: wrap;
-            gap: 12px 30px;
-            margin-bottom: 10px;
+            gap: 12px;
+            margin-top: 8px;
         }
-        .info-item span:first-child {
-            font-weight: bold;
-            color: #555;
+        .tag {
+            background-color: #e9edff;
+            color: #5078f2;
+            padding: 8px 18px;
+            border-radius: 999px;
+            font-size: 1rem;
+        }
+        .plan-item {
+            background: #f7f9ff;
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 14px;
+        }
+        .plan-item h4 {
+            font-size: 1.3rem;
+            margin-bottom: 6px;
         }
         .form-wrap {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 12px;
             margin-bottom: 16px;
         }
         input, select, textarea, button {
             padding: 10px;
             border: 1px solid #ddd;
-            border-radius: 6px;
+            border-radius: 10px;
             font-size: 14px;
         }
         textarea {
             grid-column: 1 / -1;
             resize: vertical;
-            min-height: 90px;
+            min-height: 80px;
         }
         .btn-group {
             display: flex;
@@ -87,7 +103,7 @@
             transition: 0.2s;
         }
         .btn-primary {
-            background-color: #3498db;
+            background-color: #5078f2;
             color: white;
         }
         .btn-success {
@@ -115,10 +131,11 @@
         table {
             width: 100%;
             border-collapse: collapse;
+            font-size: 14px;
         }
         th, td {
             border: 1px solid #eee;
-            padding: 12px;
+            padding: 10px;
             text-align: left;
         }
         th {
@@ -128,45 +145,54 @@
             background-color: #ecf9f0;
         }
         .operate-btn {
-            padding: 5px 8px;
-            font-size: 13px;
-            margin: 0 2px;
+            padding: 4px 7px;
+            font-size: 12px;
+            margin: 0 1px;
         }
         .preview-img {
-            max-width: 180px;
+            max-width: 140px;
             border-radius: 6px;
-            margin-top:6px;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #777;
-            font-size: 14px;
+            margin-top:4px;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>史佳硕 | 个人作业主页</h1>
-        <p>工程造价专业 · 作业管理平台</p>
-    </header>
+    <div class="banner">
+        <h1>史佳硕</h1>
+        <p>工程造价专业 | 大一学生</p>
+    </div>
+
     <div class="container">
-        <!-- 个人信息卡片 -->
         <div class="card">
-            <h2>个人信息</h2>
-            <div class="info-row">
-                <div class="info-item"><span>姓名：</span>史佳硕</div>
-                <div class="info-item"><span>专业：</span>工程造价</div>
-                <div class="info-item"><span>学历：</span>本科</div>
-            </div>
-            <div class="info-row">
-                <div class="info-item"><span>简介：</span>用于存放课程作业、接收老师发布的任务，记录作业进度。</div>
+            <div class="card-title">👋 关于我</div>
+            <p>我是一名工程造价专业大一学生，正在学习BIM、造价相关基础知识，平时喜欢运动、听音乐，打好专业基础，慢慢积累工程相关知识，积极适应大学生活。</p>
+        </div>
+
+        <div class="card">
+            <div class="card-title">🛠️ 正在学习</div>
+            <div class="tag-group">
+                <span class="tag">BIM基础</span>
+                <span class="tag">工程识图</span>
+                <span class="tag">CAD入门</span>
+                <span class="tag">建筑基础</span>
+                <span class="tag">Office</span>
             </div>
         </div>
 
-        <!-- 作业管理卡片（简化快速提交） -->
         <div class="card">
-            <h2>作业中心（快速提交）</h2>
+            <div class="card-title">📁 学习计划</div>
+            <div class="plan-item">
+                <h4>学好专业基础课</h4>
+                <p>掌握建筑识图、建筑构造等基础内容，为以后算量、计价打好底子。</p>
+            </div>
+            <div class="plan-item">
+                <h4>软件入门练习</h4>
+                <p>慢慢熟悉CAD、BIM建模软件，跟着教程练习简单建模。</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">📝 作业中心（快速提交）</div>
             <div class="form-wrap">
                 <input id="workTitle" placeholder="作业标题（必填）">
                 <input id="workTeacher" placeholder="授课老师">
@@ -179,12 +205,14 @@
                 <input id="imgUrl" placeholder="图片链接（可选，图床链接）">
                 <textarea id="workContent" placeholder="作业内容、文字说明、附件链接等，任意形式都可以填写"></textarea>
             </div>
+
             <div class="btn-group">
                 <button class="btn-primary" onclick="addWork()">提交作业</button>
                 <button class="btn-warning" onclick="exportData()">导出备份</button>
                 <button class="btn-success" onclick="importData()">导入备份</button>
                 <input type="file" id="fileInput" accept=".json" style="display:none" onchange="readFile(event)">
             </div>
+
             <div class="filter-bar">
                 <input id="search" placeholder="搜索标题/老师/课程" oninput="render()">
                 <select id="filterTeacher" onchange="render()">
@@ -196,15 +224,16 @@
                     <option value="已完成">已完成</option>
                 </select>
             </div>
+
             <table>
                 <thead>
                     <tr>
                         <th>老师</th>
                         <th>课程</th>
-                        <th>作业标题</th>
-                        <th>截止日期</th>
+                        <th>标题</th>
+                        <th>截止</th>
                         <th>状态</th>
-                        <th>内容预览</th>
+                        <th>预览</th>
                         <th>操作</th>
                     </tr>
                 </thead>
@@ -213,21 +242,16 @@
             </table>
         </div>
     </div>
-    <footer>
-        © 史佳硕 作业主页
-    </footer>
 
     <script>
-        // ========== 密码设置，在这里可以自行修改密码 ==========
         const SITE_PASSWORD = "sj2026";
         let workList = JSON.parse(localStorage.getItem("workList")) || [];
         let editIndex = -1;
 
-        // 密码校验函数
-        function checkPassword(){
+        function checkPassword() {
             const pwd = prompt("请输入操作密码：");
-            if(pwd === null) return false;
-            if(pwd !== SITE_PASSWORD){
+            if (pwd === null) return false;
+            if (pwd !== SITE_PASSWORD) {
                 alert("密码错误！");
                 return false;
             }
@@ -239,8 +263,7 @@
         }
 
         function addWork() {
-            // 新增作业前验证密码
-            if(!checkPassword()) return;
+            if (!checkPassword()) return;
 
             const title = document.getElementById("workTitle").value.trim();
             const teacher = document.getElementById("workTeacher").value.trim();
@@ -254,13 +277,16 @@
                 alert("作业标题不能为空！");
                 return;
             }
+
             const item = { title, teacher, course, deadline, status, content, imgUrl };
+
             if (editIndex >= 0) {
                 workList[editIndex] = item;
                 editIndex = -1;
             } else {
                 workList.push(item);
             }
+
             save();
             clearInput();
             render();
@@ -282,26 +308,27 @@
             const fTeacher = document.getElementById("filterTeacher").value;
             const fStatus = document.getElementById("filterStatus").value;
 
-            let tempList = workList.filter(item => {
+            const tempList = workList.filter(item => {
                 const txt = (item.teacher + item.course + item.title).toLowerCase();
                 const matchSearch = txt.includes(search);
                 const matchT = !fTeacher || item.teacher === fTeacher;
                 const matchS = !fStatus || item.status === fStatus;
                 return matchSearch && matchT && matchS;
-            })
+            });
 
             const body = document.getElementById("tableBody");
             body.innerHTML = "";
-            tempList.forEach((item, idx) => {
+
+            tempList.forEach(item => {
                 const tr = document.createElement("tr");
                 if (item.status === "已完成") tr.className = "done";
 
                 let previewHtml = "";
-                if(item.imgUrl){
-                    previewHtml += `<br><img class="preview-img" src="${item.imgUrl}" alt="作业图片">`
+                if (item.imgUrl) {
+                    previewHtml += `<br><img class="preview-img" src="${item.imgUrl}" alt="作业图片">`;
                 }
-                if(item.content){
-                    previewHtml = item.content.slice(0,40) + (item.content.length>40?"...":"") + previewHtml;
+                if (item.content) {
+                    previewHtml = item.content.slice(0, 30) + (item.content.length > 30 ? "..." : "") + previewHtml;
                 }
 
                 tr.innerHTML = `
@@ -310,34 +337,36 @@
                     <td>${item.title}</td>
                     <td>${item.deadline || "-"}</td>
                     <td>${item.status}</td>
-                    <td style="max-width:240px;">${previewHtml || "无内容"}</td>
+                    <td style="max-width:160px;">${previewHtml || "无内容"}</td>
                     <td>
-                        <button class="operate-btn btn-success" onclick="toggleStatus(${workList.indexOf(item)})">切换状态</button>
+                        <button class="operate-btn btn-success" onclick="toggleStatus(${workList.indexOf(item)})">切换</button>
                         <button class="operate-btn btn-warning" onclick="edit(${workList.indexOf(item)})">编辑</button>
                         <button class="operate-btn btn-danger" onclick="del(${workList.indexOf(item)})">删除</button>
                     </td>
-                `
+                `;
                 body.appendChild(tr);
-            })
+            });
 
-            // 更新老师筛选下拉
             const tSet = [...new Set(workList.map(x => x.teacher).filter(Boolean))];
             const selT = document.getElementById("filterTeacher");
             selT.innerHTML = `<option value="">全部老师</option>`;
-            tSet.forEach(t => selT.innerHTML += `<option value="${t}">${t}</option>`);
+            tSet.forEach(t => {
+                selT.innerHTML += `<option value="${t}">${t}</option>`;
+            });
         }
 
         function toggleStatus(i) {
-            if(!checkPassword()) return;
+            if (!checkPassword()) return;
             workList[i].status = workList[i].status === "未完成" ? "已完成" : "未完成";
             save();
             render();
         }
 
         function edit(i) {
-            if(!checkPassword()) return;
+            if (!checkPassword()) return;
             editIndex = i;
             const it = workList[i];
+
             document.getElementById("workTitle").value = it.title;
             document.getElementById("workTeacher").value = it.teacher;
             document.getElementById("workCourse").value = it.course;
@@ -345,21 +374,21 @@
             document.getElementById("workStatus").value = it.status;
             document.getElementById("workContent").value = it.content;
             document.getElementById("imgUrl").value = it.imgUrl;
-            window.scrollTo(0,0);
+            window.scrollTo(0, 0);
         }
 
         function del(i) {
-            if(!checkPassword()) return;
-            if(confirm("确定删除这条作业？")){
-                workList.splice(i,1);
+            if (!checkPassword()) return;
+            if (confirm("确定删除这条作业？")) {
+                workList.splice(i, 1);
                 save();
                 render();
             }
         }
 
         function exportData() {
-            if(!checkPassword()) return;
-            const blob = new Blob([JSON.stringify(workList,null,2)], {type:"application/json"});
+            if (!checkPassword()) return;
+            const blob = new Blob([JSON.stringify(workList, null, 2)], { type: "application/json" });
             const url = URL.createObjectURL(blob);
             const a = document.createElement("a");
             a.href = url;
@@ -367,29 +396,33 @@
             a.click();
             URL.revokeObjectURL(url);
         }
-        function importData(){
-            if(!checkPassword()) return;
+
+        function importData() {
+            if (!checkPassword()) return;
             document.getElementById("fileInput").click();
         }
-        function readFile(e){
+
+        function readFile(e) {
             const f = e.target.files[0];
-            if(!f) return;
+            if (!f) return;
+
             const r = new FileReader();
-            r.onload = function(ev){
-                try{
+            r.onload = function(ev) {
+                try {
                     const arr = JSON.parse(ev.target.result);
-                    if(Array.isArray(arr)){
+                    if (Array.isArray(arr)) {
                         workList = arr;
                         save();
                         render();
                         alert("导入成功！");
                     }
-                }catch(err){
+                } catch (err) {
                     alert("文件格式错误");
                 }
-            }
+            };
             r.readAsText(f);
         }
+
         render();
     </script>
 </body>
